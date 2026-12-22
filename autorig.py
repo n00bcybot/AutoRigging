@@ -706,8 +706,7 @@ class Interface:
         elbowVec = om.MVector(elbowPos[0], elbowPos[1], elbowPos[2])
         wristVec = om.MVector(wristPos[0], wristPos[1], wristPos[2])
 
-        midPoint = (
-                               wristVec - armVec) * 0.5 + armVec  # Subtract the arm position from the wrist position, multiply by 0.5 to find the midpoint.
+        midPoint = (wristVec - armVec) * 0.5 + armVec  # Subtract the arm position from the wrist position, multiply by 0.5 to find the midpoint.
         # + armVec places the new vector at the arm's position
         poleVectorPos = (
                                     elbowVec - midPoint) * 10 + elbowVec  # Subtract the midpoint from the elbow's and place it on the elbow
